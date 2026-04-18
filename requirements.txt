@@ -1,0 +1,4 @@
+pandas
+pytesseract
+opencv-python
+streamlit
